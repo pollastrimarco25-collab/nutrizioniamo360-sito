@@ -1,6 +1,126 @@
 {
   "numeri": [
     {
+      "settimana": "2026-11-30",
+      "articoli": [
+        {
+          "pmid": "43095819",
+          "titolo_originale": "Resistance Training to Failure Improves Strength and Performance in Frail Older Adults Regardless of Intensity.",
+          "rivista": "Journal of cachexia, sarcopenia and muscle",
+          "rivista_abbr": "J Cachexia Sarcopenia Muscle",
+          "data": "2026-12",
+          "doi": "10.1002/jcsm.70445",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43095819/",
+          "tema": "Longevità",
+          "titolo_it": "L'allenamento di resistenza fino al cedimento migliora forza e performance negli anziani fragili indipendentemente dall'intensità",
+          "tipo_studio": "RCT di 12 settimane con doppia randomizzazione (intensità di allenamento e intervento proteico)",
+          "popolazione": "295 anziani fragili residenti in comunità (età media 74.0 ± 6.0 anni; 69% donne)",
+          "obiettivo": "Verificare se sia identificabile un'intensità ottimale di allenamento di resistenza progressivo condotto fino al cedimento muscolare volontario, e se tale ottimo sia influenzato da un intervento proteico dietetico.",
+          "risultati": [
+            "Nell'intera coorte, la 1RM alla leg press è passata da 101 ± 27 kg a 126 ± 35 kg (+25 kg; p < 0.001) e la 1RM alla leg extension da 52 ± 17 a 69 ± 21 kg (+17 kg; p < 0.001).",
+            "Performance fisica migliorata in modo significativo: SPPB +0.4 punti (da 9.7 ± 1.8 a 10.1 ± 1.8); 5-times chair stand -1.0 s (da 15.1 ± 4.9 a 14.1 ± 4.6); 30-s chair stand +1.0 ripetizioni (da 11.2 ± 3.7 a 12.3 ± 3.3). La velocità del cammino sui 4 m ha mostrato una variazione minima (da 1.07 ± 0.2 a 1.05 ± 0.23 m/s).",
+            "Tra i livelli di intensità (13 livelli, 20%-80% della 1RM) non è stata identificata un'intensità ottimale.",
+            "L'intervento proteico non ha influenzato il pattern di risposta all'intensità."
+          ],
+          "limiti": "Limiti dichiarati non riportati nell'abstract. Dal disegno: durata di 12 settimane; l'abstract non descrive un gruppo di controllo senza allenamento; i risultati per singolo livello di intensità e per cluster (con valori p e intervalli di confidenza) non sono riportati nell'abstract.",
+          "perche_selezionato": "Lo studio, su una popolazione fragile, confronta un'ampia gamma di intensità di allenamento di resistenza e valuta in parallelo l'effetto di un intervento proteico sulla risposta.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43045041",
+          "titolo_originale": "Carbohydrate quality and progression trajectories of cardiometabolic multimorbidity: a prospective cohort study with multiomics analyses.",
+          "rivista": "The American journal of clinical nutrition",
+          "rivista_abbr": "Am J Clin Nutr",
+          "data": "2026-11-18",
+          "doi": "10.1016/j.ajcnut.2026.101629",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43045041/",
+          "tema": "Prevenzione e infiammazione",
+          "titolo_it": "Qualità dei carboidrati e traiettorie di progressione della multimorbidità cardiometabolica: studio di coorte prospettico con analisi multiomiche",
+          "tipo_studio": "Coorte prospettica (UK Biobank) con analisi multiomiche esplorative e studio di interazione gene-ambiente (GEWIS)",
+          "popolazione": "177 763 partecipanti UK Biobank privi di malattie cardiometaboliche (CMD) al basale",
+          "obiettivo": "Indagare le associazioni tra qualità dei carboidrati e progressione della multimorbidità cardiometabolica (CMM) ed esplorare possibili firme multiomiche, vie metaboliche e modificazione dell'effetto da parte del background genetico.",
+          "risultati": [
+            "Durante un follow-up mediano di 12.56 anni, 37 527, 5 751 e 650 partecipanti hanno sviluppato rispettivamente una prima, una seconda e una terza CMD.",
+            "Carboidrati di alta e bassa qualità sono risultati associati in direzione opposta all'accumulo di CMM, con associazione più forte per ≥3 CMD: HR (IC 95%) 0.92 (0.86, 0.98) e 1.11 (1.05, 1.19), rispettivamente. Nelle analisi multistato, per la progressione da ipertensione a diabete di tipo 2 (T2D) gli HR (IC 95%) sono stati 0.98 (0.96, 0.99) e 1.05 (1.03, 1.06), rispettivamente.",
+            "Nelle analisi di mediazione multiomica esplorative, le proporzioni di mediazione stimate per il T2D sono state 40.1% per la via PPAR con carboidrati di alta qualità e 36.2% e 36.4% per le vie PI3K-Akt e MAPK con carboidrati di bassa qualità.",
+            "Il GEWIS ha identificato loci candidati di interazione: i carboidrati di alta qualità sono associati inversamente all'insorgenza di malattia coronarica nei portatori TT di rs17589271 e positivamente nei portatori GT/GG [HR (IC 95%) 0.95 (0.93, 0.98) e 1.22 (1.10, 1.35)]. I carboidrati di bassa qualità mostrano un'associazione più forte con la progressione da CMD pregresse a T2D nei portatori AG/AA di rs144465069 [HR (IC 95%) 2.09 (1.57, 2.78)]."
+          ],
+          "limiti": "Limiti dichiarati non riportati nell'abstract. Dal disegno: studio osservazionale, quindi i risultati indicano associazioni e non causalità; le analisi di mediazione e genetiche sono definite esplorative; metodo di rilevazione dell'alimentazione e aggiustamenti per fattori di confondimento non riportati nell'abstract.",
+          "perche_selezionato": "Lo studio, su una coorte molto ampia, descrive l'associazione tra qualità dei carboidrati e progressione della multimorbidità cardiometabolica, con analisi esplorative su vie molecolari e varianti genetiche.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43101109",
+          "titolo_originale": "Effects of acute caffeine ingestion on sport-specific skills, physical performance, on-field competition performance, and perceived fatigue in team sport athletes: a systematic review and meta-analysis.",
+          "rivista": "Frontiers in nutrition",
+          "rivista_abbr": "Front Nutr",
+          "data": "2026-11-05",
+          "doi": "10.3389/fnut.2026.1943680",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43101109/",
+          "tema": "Nutrizione sportiva",
+          "titolo_it": "Effetti dell'assunzione acuta di caffeina su abilità sport-specifiche, performance fisica, performance in competizione sul campo e fatica percepita negli atleti di sport di squadra: revisione sistematica e meta-analisi",
+          "tipo_studio": "Revisione sistematica con meta-analisi di 97 studi (trial crossover randomizzati), protocollo preregistrato (OSF), secondo PRISMA 2020",
+          "popolazione": "1 516 atleti di sport di squadra (97 studi inclusi)",
+          "obiettivo": "Valutare gli effetti acuti della caffeina su abilità tecniche sport-specifiche, performance fisica, performance in competizione sul campo e fatica percepita negli atleti di sport di squadra.",
+          "risultati": [
+            "Effetti significativi della caffeina nelle analisi aggregate (tutti p < 0.05): abilità tecniche degli arti superiori (g = 0.25), performance fisica in partita (g = 0.23), tempo di sprint (g = -0.34), capacità di sprint ripetuti (g = -0.34), agilità (g = -0.34), salto singolo (g = 0.29), forza muscolare (g = 0.20), potenza erogata (g = 0.33).",
+            "Nessun effetto aggregato significativo per abilità tecniche degli arti inferiori, performance tecnica in partita, outcome legati alla resistenza e fatica percepita.",
+            "Dopo correzione globale, nessun effetto omnibus dei moderatori (dose di caffeina, formulazione, tipo di sport, sesso, livello di allenamento) è rimasto significativo nell'analisi primaria; i livelli dei moderatori supportati da meno di cinque studi sono stati considerati solo esplorativi.",
+            "Le analisi di sensibilità sono risultate in genere coerenti con quelle primarie; il tempo a esaurimento è diventato significativo solo con l'assunzione di correlazione estrema (r_pair = 0.80)."
+          ],
+          "limiti": "Gli autori indicano che le evidenze correlate restano insufficienti per trarre conclusioni definitive e per determinare un protocollo ottimale di supplementazione; i sottogruppi con meno di cinque studi sono esplorativi. Eterogeneità (I²) e valutazione del rischio di bias non riportate nell'abstract.",
+          "perche_selezionato": "La meta-analisi copre 97 studi e diversi domini di outcome (abilità tecniche, performance fisica, performance in partita, fatica percepita) sulla caffeina acuta negli sport di squadra, con analisi dei moderatori.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43049482",
+          "titolo_originale": "Non-hormonal management of menopause symptoms-the statement of the European Society of Gynecology.",
+          "rivista": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology",
+          "rivista_abbr": "Gynecol Endocrinol",
+          "data": "2026-11-18",
+          "doi": "10.1080/09513590.2026.2751783",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43049482/",
+          "tema": "Salute femminile",
+          "titolo_it": "Gestione non ormonale dei sintomi della menopausa: il documento di posizione della Società Europea di Ginecologia",
+          "tipo_studio": "Documento di consenso/linee guida di un panel di esperti basato su revisione della letteratura (MEDLINE, EMBASE); non è uno studio primario",
+          "popolazione": "Donne con sintomi menopausali (sintomi vasomotori, disturbi del sonno, disturbi dell'umore, sindrome genitourinaria della menopausa); numero di studi e partecipanti non riportato nell'abstract",
+          "obiettivo": "Rivedere e formulare raccomandazioni basate sulle evidenze sugli interventi non ormonali per la gestione dei sintomi menopausali.",
+          "risultati": [
+            "Secondo il documento, la modifica dello stile di vita (alimentazione sana, attività fisica regolare, controllo del peso, igiene del sonno, interventi comportamentali) costituisce il fondamento dell'assistenza in menopausa.",
+            "Tra i trattamenti farmacologici per i sintomi vasomotori, SSRI, SNRI, gabapentin, clonidina, ossibutinina e pregabalin mostrano gradi variabili di efficacia; gli antagonisti dei recettori delle neurochinine (fezolinetant, elinzanetant) sono indicati come le terapie farmacologiche non ormonali con le evidenze di efficacia più solide oggi disponibili.",
+            "Terapia cognitivo-comportamentale e ipnosi clinica riducono il disagio correlato ai sintomi vasomotori e migliorano sonno e qualità di vita. Per gli approcci complementari (mindfulness, yoga, agopuntura, agopressione, riflessologia, fitoestrogeni, S-equolo, DT56a, estratti purificati di polline, cimicifuga) le evidenze vanno da moderate a limitate.",
+            "Per la sindrome genitourinaria della menopausa, lubrificanti, idratanti, preparati di acido ialuronico e allenamento del pavimento pelvico forniscono beneficio sintomatico; le evidenze attuali non supportano l'uso routinario della terapia laser vaginale."
+          ],
+          "limiti": "Limiti non riportati nell'abstract. Dal disegno: sintesi di esperti mediante processo di consenso strutturato, non una meta-analisi quantitativa; criteri di ricerca, gradazione delle evidenze e dati numerici di efficacia non riportati nell'abstract.",
+          "perche_selezionato": "Il documento offre una panoramica, a livello di società scientifica europea, delle opzioni non ormonali per i sintomi menopausali, incluse le misure di stile di vita come l'alimentazione.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43058101",
+          "titolo_originale": "Temporal strain-resolved metagenomics associates IBD dysbiosis with gastrointestinal inflammation.",
+          "rivista": "Nature communications",
+          "rivista_abbr": "Nat Commun",
+          "data": "2026-10-21",
+          "doi": "10.1038/s41467-026-78621-7",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43058101/",
+          "tema": "Microbiota",
+          "titolo_it": "La metagenomica temporale a risoluzione di ceppo associa la disbiosi nelle IBD all'infiammazione gastrointestinale",
+          "tipo_studio": "Meta-analisi di 4 839 metagenomi pubblici (studio osservazionale, analisi temporale a risoluzione di ceppo)",
+          "popolazione": "4 839 metagenomi intestinali pubblici da soggetti con malattie infiammatorie intestinali (IBD) e confronti; composizione per sottotipo e numero di individui non riportati nell'abstract",
+          "obiettivo": "Distinguere gli effetti di sottotipi di IBD, infiammazione, variabilità temporale e variabilità individuale sulla composizione del microbioma intestinale.",
+          "risultati": [
+            "Dopo aver tenuto conto della variazione temporale, la disbiosi associata alle IBD è risultata caratterizzata principalmente da una deplezione relativa di batteri commensali, più che da un'espansione di taxa associati alla malattia, con aumento della variabilità del microbioma sia entro sia tra individui.",
+            "Il 30% delle specie è risultato associato alle IBD, ma solo il 73% di queste associazioni è rimasto coerente in tutti i punti temporali.",
+            "I batteri associati alle IBD hanno mostrato ridotta persistenza nell'ospite, maggiore perdita di ceppi e minore attecchimento (engraftment) dei ceppi; l'8% delle specie commensali ha mostrato associazioni con le IBD a livello di ceppo indipendenti dalle variazioni a livello di specie.",
+            "Con un indice infiammatorio definito dagli autori, l'infiammazione spiega gran parte della variazione osservata nella composizione e nell'abbondanza microbica."
+          ],
+          "limiti": "Limiti dichiarati non riportati nell'abstract. Dal disegno: analisi di dati pubblici osservazionali, che consente di descrivere associazioni; l'interpretazione degli autori di un possibile contributo dell'infiammazione alla perdita di commensali non è dimostrabile dal solo disegno. Misure di effetto con intervalli di confidenza e valori p non riportate nell'abstract.",
+          "perche_selezionato": "Lo studio caratterizza, su un ampio insieme di metagenomi con dimensione temporale, le alterazioni del microbioma nelle IBD e la loro associazione con l'infiammazione.",
+          "nota_redazione": ""
+        }
+      ]
+    },
+    {
       "settimana": "2026-11-23",
       "articoli": [
         {
@@ -477,5 +597,5 @@
       ]
     }
   ],
-  "aggiornato": "2026-11-23T17:00+01:00"
+  "aggiornato": "2026-11-30T17:57+01:00"
 }
