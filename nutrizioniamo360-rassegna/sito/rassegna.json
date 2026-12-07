@@ -1,6 +1,126 @@
 {
   "numeri": [
     {
+      "settimana": "2026-12-07",
+      "articoli": [
+        {
+          "pmid": "43092893",
+          "titolo_originale": "Creatine Supplementation Across Health and Performance Outcomes: An Umbrella Review of Systematic Reviews and Meta-Analyses.",
+          "rivista": "Nutrients",
+          "rivista_abbr": "Nutrients",
+          "data": "2026-11-13",
+          "doi": "10.3390/nu18223776",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43092893/",
+          "tema": "Nutrizione sportiva",
+          "titolo_it": "Supplementazione di creatina negli esiti di salute e di performance: una umbrella review di revisioni sistematiche e meta-analisi",
+          "tipo_studio": "Umbrella review di 45 revisioni sistematiche con meta-analisi quantitativa (PRIOR; registrata in PROSPERO CRD420261501087)",
+          "popolazione": "45 revisioni sistematiche incluse, per 395 studi primari unici. La maggior parte delle revisioni riguarda popolazioni sane, fisicamente attive o atlete. Le coorti cliniche (es. BPCO, scompenso cardiaco, malattia renale cronica, depressione, malattie metaboliche) compaiono in circa un quinto delle revisioni, soprattutto in campioni misti di partecipanti sani e clinici.",
+          "obiettivo": "Sintetizzare le evidenze delle revisioni sistematiche e meta-analisi sulla supplementazione di creatina, valutando qualità metodologica, certezza delle evidenze e sovrapposizione degli studi primari.",
+          "risultati": [
+            "La creatina ha mostrato effetti favorevoli su alcune misure di forza muscolare, potenza, massa magra e funzione fisica, con risultati più coerenti in associazione ad allenamento contro resistenza. Per cognizione, i risultati suggeriscono miglioramenti in alcune misure di memoria, attenzione e velocità di elaborazione. Le evidenze su resistenza, recupero, infiammazione ed esiti di salute mentale sono risultate miste o specifiche per esito.",
+            "La creatinina sierica è aumentata, mentre il GFR misurato con Cr-EDTA e i marcatori urinari di danno renale non hanno mostrato variazioni significative. Le evidenze sulla sicurezza renale a lungo termine restano limitate.",
+            "Nessuna revisione ha ottenuto un'alta affidabilità secondo AMSTAR-2 e quasi la metà è stata classificata come criticamente bassa.",
+            "La sovrapposizione degli studi primari è risultata lieve (CCA globale: 3.49%), ma 395 studi unici hanno generato 1 001 inclusioni studio-revisione. Secondo gli autori, la concordanza tra revisioni non equivale necessariamente a replicazione indipendente."
+          ],
+          "limiti": "Dichiarati: assenza di revisioni ad alta affidabilità (AMSTAR-2), quasi metà a qualità criticamente bassa, ampio riutilizzo degli stessi studi primari tra le sintesi, variabilità di popolazioni ed esiti, evidenze limitate sulla sicurezza renale a lungo termine.",
+          "perche_selezionato": "Offre un quadro complessivo, con valutazione di qualità e sovrapposizione, delle evidenze sulla creatina in ambiti sia di performance sia clinici.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43092919",
+          "titolo_originale": "Seed Oils, Dietary Linoleic Acid, and Omega-6 Biomarkers in Adult Health: An Umbrella Review of Systematic Reviews and Meta-Analyses.",
+          "rivista": "Nutrients",
+          "rivista_abbr": "Nutrients",
+          "data": "2026-11-16",
+          "doi": "10.3390/nu18223802",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43092919/",
+          "tema": "Nutrizione clinica",
+          "titolo_it": "Oli di semi, acido linoleico alimentare e biomarcatori degli omega-6 nella salute dell'adulto: una umbrella review di revisioni sistematiche e meta-analisi",
+          "tipo_studio": "Umbrella review di 33 sintesi (revisioni sistematiche/meta-analisi) nell'adulto; AMSTAR 2 e ROBIS; nessuna meta-meta-analisi; non registrata prospetticamente",
+          "popolazione": "Adulti; escluse gravidanza ed età pediatrica. 33 sintesi incluse; numero totale di partecipanti non riportato nell'abstract.",
+          "obiettivo": "Valutare le evidenze negli adulti sul rapporto tra oli di semi, acido linoleico (LA) e acidi grassi polinsaturi n-6 e salute, distinguendo oli specifici, acidi grassi alimentari e biomarcatori circolanti/tissutali.",
+          "risultati": [
+            "Le sei sintesi a maggiore affidabilità non erano indipendenti: quattro provenivano da un unico programma commissionato dall'OMS e condividevano gli stessi trial.",
+            "Nei trial randomizzati che aumentavano gli omega-6, l'effetto sulla mortalità per tutte le cause è risultato scarso o nullo (RR 1.00, IC 95% 0.88-1.12; robusto all'esclusione di entrambi i trial). Per gli eventi cardiovascolari RR 0.97 (0.81-1.15), con eterogeneità dovuta soprattutto al trial di Sydney. La certezza è bassa.",
+            "In un sottogruppo che gli autori definiscono generatore di ipotesi, i trial specifici sul LA hanno mostrato più eventi cardiovascolari rispetto ai trial misti n-6/n-3 (RR 1.45 vs. 0.80; due trial per gruppo).",
+            "Le evidenze prospettiche alimentari/circolanti hanno mostrato in genere associazioni inverse, per lo più da coorti sovrapposte. Gli oli ricchi di LA hanno ridotto il colesterolo LDL quando sostituivano il burro (girasole -0.34 mmol/L per 10% dell'energia), con differenze minime rispetto ad altri oli insaturi e senza aumento dei principali marcatori infiammatori. I risultati sul cancro variavano per sede e metrica di esposizione, inclusa un'associazione positiva non graduata tra LA alimentare e tumore del colon-retto, con stima imprecisa per il LA tissutale."
+          ],
+          "limiti": "Dichiarati: revisione non registrata prospetticamente; livelli di confidenza assegnati con una regola definita post hoc durante la peer review; nessuna meta-meta-analisi; non indipendenza delle sintesi a maggiore affidabilità e sovrapposizione delle coorti; evidenza prevalentemente a bassa certezza; evidenze cliniche a lungo termine sui singoli oli limitate; analisi di sottogruppo esplorativa.",
+          "perche_selezionato": "Affronta un tema controverso, separando oli, nutrienti di sostituzione, esito e disegno, con valutazione di qualità e sovrapposizione delle sintesi.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43092945",
+          "titolo_originale": "Resistance Training Combined with Nutritional Supplementation in Older Adults with Sarcopenia: A Systematic Review and Meta-Analysis of Post-Exercise and Daily Supplementation Schedules.",
+          "rivista": "Nutrients",
+          "rivista_abbr": "Nutrients",
+          "data": "2026-11-17",
+          "doi": "10.3390/nu18223826",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43092945/",
+          "tema": "Longevità",
+          "titolo_it": "Allenamento contro resistenza associato a supplementazione nutrizionale in anziani con sarcopenia: revisione sistematica e meta-analisi degli schemi di supplementazione post-esercizio e giornaliera",
+          "tipo_studio": "Revisione sistematica e meta-analisi di 17 RCT (modelli a effetti casuali; GRADE)",
+          "popolazione": "905 partecipanti di età ≥ 60 anni con sarcopenia, in 17 trial.",
+          "obiettivo": "Confrontare gli effetti dell'allenamento contro resistenza combinato con supplementazione nutrizionale post-esercizio o giornaliera su forza di presa (HGS), velocità del cammino, BMI, misure correlate alla massa muscolare e massa magra (LM/FFM).",
+          "risultati": [
+            "HGS (13 trial): stima complessiva a favore dell'intervento combinato, MD = 1.97 kg, IC 95% [1.10, 2.84]; I² = 58%.",
+            "Rispetto ai comparatori specifici degli studi, la MD per HGS è stata 1.03 kg (IC 95% [-0.19, 2.25]) con supplementazione post-esercizio e 2.50 kg (IC 95% [1.52, 3.47]) con supplementazione giornaliera. Per la velocità del cammino nessuna sintesi ha mostrato un chiaro effetto. Il BMI con supplementazione giornaliera non differiva in modo significativo (MD = 0.40 kg/m², IC 95% [-0.10, 0.90]).",
+            "La stima giornaliera per le misure correlate alla massa muscolare era positiva ma sensibile all'esclusione di singoli studi, mentre per il post-esercizio l'IC includeva lo zero. Le stime di LM/FFM erano positive in entrambi gli schemi.",
+            "La certezza delle evidenze era moderata per HGS e BMI con supplementazione giornaliera, bassa o molto bassa per gli altri confronti."
+          ],
+          "limiti": "Dichiarati: la sintesi delle misure correlate alla massa muscolare è da considerarsi esplorativa per l'eterogeneità dei costrutti sottostanti; sensibilità all'esclusione di singoli studi; certezza bassa o molto bassa per la maggior parte dei confronti; necessità di trial comparativi sul timing della supplementazione. Tipo e composizione dei supplementi: non riportati nell'abstract.",
+          "perche_selezionato": "Confronta indirettamente gli schemi di supplementazione (post-esercizio vs giornaliera) in anziani con sarcopenia, con certezza delle evidenze valutata con GRADE.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43094186",
+          "titolo_originale": "Probiotic Supplementation Reduces Waist Circumference in Adults With Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+          "rivista": "Journal of human nutrition and dietetics : the official journal of the British Dietetic Association",
+          "rivista_abbr": "J Hum Nutr Diet",
+          "data": "2026-12",
+          "doi": "10.1111/jhn.70379",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43094186/",
+          "tema": "Microbiota",
+          "titolo_it": "La supplementazione con probiotici riduce la circonferenza vita negli adulti con diabete mellito di tipo 2: revisione sistematica e meta-analisi",
+          "tipo_studio": "Revisione sistematica e meta-analisi di 22 RCT (PRISMA 2020; PROSPERO CRD42023480243; RoB 2; GRADE)",
+          "popolazione": "Adulti con diabete mellito di tipo 2 (T2DM); 22 RCT inclusi; numero di partecipanti non riportato nell'abstract.",
+          "obiettivo": "Valutare gli effetti della supplementazione con probiotici sugli esiti antropometrici nei pazienti con T2DM, con particolare attenzione alla circonferenza vita (WC).",
+          "risultati": [
+            "Nessun effetto complessivo significativo sul peso corporeo o sul BMI.",
+            "Gli interventi di durata ≥ 8 settimane hanno ridotto significativamente la WC (IC 95%: da -3.80 a -0.11), con certezza moderata secondo GRADE. La stima puntuale non è riportata nell'abstract.",
+            "Tra gli studi che riportavano riduzioni della WC, l'HbA1c era inferiore di 0.64% (IC 95%: da -0.81 a -0.46).",
+            "Tra gli studi con riduzioni del BMI, si è osservata una diminuzione media della glicemia a digiuno di 12.14 mg/dL (IC 95%: da -17.74 a -6.54)."
+          ],
+          "limiti": "Non dichiarati esplicitamente nell'abstract. Dal disegno: le analisi su HbA1c e glicemia a digiuno sono condizionate a studi selezionati in base alla riduzione di WC o BMI, quindi non indipendenti dall'esito; le stime puntuali per WC, i ceppi probiotici, le dosi e il numero di partecipanti non sono riportati nell'abstract.",
+          "perche_selezionato": "Segnala un effetto sulla circonferenza vita in assenza di effetto su peso e BMI nel T2DM, con certezza GRADE moderata per interventi di almeno 8 settimane.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43103492",
+          "titolo_originale": "Maternal mid upper arm circumference during pregnancy and neonatal outcomes in low- and middle-income countries: a systematic review and meta-analysis.",
+          "rivista": "Advances in nutrition (Bethesda, Md.)",
+          "rivista_abbr": "Adv Nutr",
+          "data": "2026-11-27",
+          "doi": "10.1016/j.advnut.2026.100781",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43103492/",
+          "tema": "Salute femminile",
+          "titolo_it": "Circonferenza media del braccio materna in gravidanza ed esiti neonatali nei paesi a basso e medio reddito: revisione sistematica e meta-analisi",
+          "tipo_studio": "Revisione sistematica e meta-analisi di 47 studi longitudinali (random-effects DerSimonian-Laird; PROSPERO CRD420251119566)",
+          "popolazione": "Donne in gravidanza in paesi a basso e medio reddito (LMIC); 47 studi inclusi su 977 identificati (161 valutati a testo pieno), prevalentemente in Africa sub-sahariana (n=24; 51%) e Asia meridionale (n=10; 21%). Numero totale di partecipanti non riportato nell'abstract.",
+          "obiettivo": "Sintetizzare le evidenze sull'associazione tra MUAC materna in gravidanza ed esiti neonatali avversi.",
+          "risultati": [
+            "La denutrizione era definita con cut-off MUAC molto variabili, da <21 cm a <27.5 cm; il più frequente era MUAC<23 cm (n=18; 38%).",
+            "Nell'analisi aggregata, MUAC<23 cm è risultata associata a maggiori odds di basso peso alla nascita (1.74, IC 95%: 1.52-1.98; n=9), parto pretermine (1.95; IC 95%: 1.58-2.42; n=4) e SGA (1.5; IC 95%: 1.28-1.76; n=5).",
+            "Le inferenze erano in genere coerenti indipendentemente dal momento di misurazione della MUAC in gravidanza e dall'area geografica.",
+            "Pochi studi hanno valutato l'accuratezza diagnostica dei cut-off MUAC nel predire esiti avversi alla nascita, e non è emerso un cut-off ottimale coerente."
+          ],
+          "limiti": "Dichiarati: ampia variabilità tra studi in cut-off MUAC, esiti e misure di associazione; scarsità di studi sull'accuratezza diagnostica; assenza di un cut-off ottimale, per cui gli autori indicano la necessità di una meta-analisi su dati individuali. Eterogeneità statistica (I²) e rischio di bias: non riportati nell'abstract.",
+          "perche_selezionato": "Sintetizza l'associazione tra MUAC<23 cm ed esiti neonatali nei LMIC e mette in evidenza l'incertezza sul cut-off ottimale.",
+          "nota_redazione": ""
+        }
+      ]
+    },
+    {
       "settimana": "2026-11-30",
       "articoli": [
         {
@@ -597,5 +717,5 @@
       ]
     }
   ],
-  "aggiornato": "2026-11-30T17:57+01:00"
+  "aggiornato": "2026-12-07T18:02+01:00"
 }
