@@ -1,6 +1,125 @@
 {
   "numeri": [
     {
+      "settimana": "2026-12-14",
+      "articoli": [
+        {
+          "pmid": "43160492",
+          "titolo_originale": "Dietary sugar composition, biological aging, and mortality and life expectancy: a multi-omics prospective cohort study.",
+          "rivista": "The American journal of clinical nutrition",
+          "rivista_abbr": "Am J Clin Nutr",
+          "data": "2026-12-09",
+          "doi": "10.1016/j.ajcnut.2026.101666",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43160492/",
+          "tema": "Nutrizione clinica",
+          "titolo_it": "Composizione degli zuccheri alimentari, invecchiamento biologico, mortalità e aspettativa di vita: studio di coorte prospettico multi-omico",
+          "tipo_studio": "Coorte prospettica (UK Biobank) con analisi multi-omiche (metabolomica e proteomica plasmatiche), interazione con punteggio di rischio poligenico e analisi di mediazione",
+          "popolazione": "142 606 adulti sani della UK Biobank; dati dietetici da un massimo di cinque richiami alimentari delle 24 ore (mediana: 2).",
+          "obiettivo": "Valutare l'associazione prospettica tra composizione degli zuccheri alimentari (zuccheri liberi, non liberi e loro rapporto), mortalità e aspettativa di vita, esplorando l'interazione con il rischio poligenico di longevità (PRS) e i possibili meccanismi molecolari.",
+          "risultati": [
+            "Il rapporto zuccheri liberi/non liberi ha mostrato un'associazione lineare positiva con la mortalità per tutte le cause (HR quintile più alto vs più basso: 1.28; IC 95%: 1.17, 1.40; P-trend <0.001); il 21.3% dell'associazione è risultato significativamente mediato dall'accelerazione dell'invecchiamento biologico.",
+            "L'associazione tra rapporto zuccheri e mortalità è stata osservata indipendentemente dalla predisposizione genetica alla longevità. A 45 anni, i partecipanti con PRS alto e rapporto zuccheri basso presentavano un guadagno di 0.82 anni di aspettativa di vita rispetto a quelli con PRS basso e rapporto alto.",
+            "Dieci metaboliti, riflesso del grado di saturazione degli acidi grassi e dell'infiammazione sistemica di basso grado, hanno mediato complessivamente il 27.8% dell'associazione con la mortalità.",
+            "Il rapporto zuccheri alimentari è risultato associato a un gruppo di proteine plasmatiche coinvolte soprattutto nelle risposte allo stress e infiammatorie."
+          ],
+          "limiti": "Non dichiarati nell'abstract. Dal disegno: studio osservazionale, quindi i risultati indicano associazioni e non effetti causali; l'esposizione deriva da richiami alimentari autoriferiti (mediana: 2 per partecipante). Durata del follow-up e numero di decessi non riportati nell'abstract.",
+          "perche_selezionato": "Lo studio integra dati dietetici, genetici, metabolomici e proteomici su una coorte ampia, collegando la composizione degli zuccheri alimentari a mortalità e marcatori di invecchiamento biologico.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43112835",
+          "titolo_originale": "Fermentation-independent and microbiome-linked individualized clinical responses to dietary fiber in a randomized controlled trial.",
+          "rivista": "Cell host & microbe",
+          "rivista_abbr": "Cell Host Microbe",
+          "data": "2026-11-30",
+          "doi": "10.1016/j.chom.2026.11.007",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43112835/",
+          "tema": "Nutrizione clinica",
+          "titolo_it": "Risposte cliniche individualizzate alle fibre alimentari, indipendenti dalla fermentazione e legate al microbioma, in uno studio randomizzato controllato",
+          "tipo_studio": "RCT a gruppi paralleli, 6 settimane, a tre bracci (gomma di acacia, amido resistente di tipo IV, cellulosa microcristallina non fermentabile come confronto)",
+          "popolazione": "195 adulti con eccesso ponderale.",
+          "obiettivo": "Confrontare fibre fermentabili (gomma di acacia, AG; amido resistente tipo IV, RS4) con una fibra non fermentabile (cellulosa microcristallina) per chiarire il ruolo di interazioni fibra-microbioma e fermentazione nelle risposte fisiologiche e nella loro variabilità individuale.",
+          "risultati": [
+            "AG e RS4 hanno indotto variazioni struttura-specifiche del microbiota intestinale e degli acidi grassi a catena corta, che non sono risultate associate agli esiti fisiologici; nessuna fibra ha migliorato i marcatori cardiometabolici.",
+            "Infiammazione intestinale, funzione di barriera intestinale e sazietà sono migliorate in tutti i bracci, indicando effetti indipendenti dalla fermentazione.",
+            "AG ha ridotto la grelina e questo effetto è risultato associato a geni microbici di enzimi attivi sui carboidrati.",
+            "Modelli di machine learning hanno prodotto previsioni individualizzate, fibra-specifiche e validate in cross-validation (out-of-fold), della pressione arteriosa (AG) e della proteina C-reattiva (RS4) a partire da vie metaboliche microbiche e acidi biliari fecali al basale."
+          ],
+          "limiti": "Non riportati nell'abstract (dosi, dimensioni dei singoli bracci, cecità e numeri degli esiti non riportati nell'abstract).",
+          "perche_selezionato": "Lo studio riporta, in un RCT su adulti con eccesso ponderale, l'assenza di effetto delle fibre sui marcatori cardiometabolici e la possibile previsione della risposta individuale da caratteristiche del microbioma.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43158598",
+          "titolo_originale": "Ultra-processed food intake, Crohn's disease risk, and associated multi-omic profiles in first-degree relatives.",
+          "rivista": "Gut microbes",
+          "rivista_abbr": "Gut Microbes",
+          "data": "2026-12-09",
+          "doi": "10.1080/19490976.2026.2773830",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43158598/",
+          "tema": "Microbiota",
+          "titolo_it": "Consumo di alimenti ultra-processati, rischio di malattia di Crohn e profili multi-omici associati nei parenti di primo grado",
+          "tipo_studio": "Coorte prospettica (progetto GEM) con analisi multi-omiche; modelli di Cox ed equazioni di stima generalizzate (GEE)",
+          "popolazione": "2 336 parenti di primo grado di pazienti con malattia di Crohn (53% femmine; età mediana 18 anni).",
+          "obiettivo": "Valutare se il consumo abituale di alimenti ultra-processati (UPF) sia associato al rischio di malattia di Crohn (CD) e a biomarcatori preclinici nei parenti di primo grado.",
+          "risultati": [
+            "Il consumo di UPF (classificazione NOVA applicata ai questionari di frequenza alimentare al basale) non è risultato associato allo sviluppo di CD.",
+            "Un maggior consumo di UPF è risultato associato a minore diversità microbica, maggiore abbondanza di Ruminococcus torques (q = 0.005), firme proteomiche di attivazione immunitaria e di vie di rimodellamento tissutale, e minori livelli di metaboliti antiossidanti circolanti, ma non ad alterazioni di permeabilità intestinale (rapporto lattulosio/mannitolo, LMR) o calprotectina fecale (FCP).",
+            "In analisi esplorative, tra gli individui con Marvinbryantia nell'ecosistema intestinale un maggior consumo di UPF è risultato associato a un aumento del rischio di CD (HR di interazione = 2.47; IC 95% 1.49-4.09; q = 0.0497)."
+          ],
+          "limiti": "Non dichiarati nell'abstract, salvo il carattere esplorativo dell'analisi di interazione con Marvinbryantia. Dal disegno: studio osservazionale; esposizione valutata da questionario di frequenza alimentare al basale. Durata del follow-up e numero di casi di CD non riportati nell'abstract.",
+          "perche_selezionato": "Lo studio non rileva un'associazione tra UPF e sviluppo di CD nei parenti di primo grado, ma descrive associazioni con profili microbiomici, proteomici e metabolomici e una possibile modifica d'effetto legata al microbioma.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43140073",
+          "titolo_originale": "Acute caffeine ingestion and reaction time-related cognitive performance in athletes: a systematic review and multilevel meta-analysis.",
+          "rivista": "Journal of the International Society of Sports Nutrition",
+          "rivista_abbr": "J Int Soc Sports Nutr",
+          "data": "2026-12-04",
+          "doi": "10.1080/15502783.2026.2770929",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43140073/",
+          "tema": "Nutrizione sportiva",
+          "titolo_it": "Assunzione acuta di caffeina e prestazione cognitiva legata al tempo di reazione negli atleti: revisione sistematica e meta-analisi multilivello",
+          "tipo_studio": "Revisione sistematica e meta-analisi multilivello (modelli random-effects a tre livelli) di 24 studi (RCT a gruppi paralleli e crossover randomizzati), secondo PRISMA; certezza delle prove valutata con GRADE",
+          "popolazione": "Atleti inclusi in 24 studi; numero totale di partecipanti non riportato nell'abstract.",
+          "obiettivo": "Valutare gli effetti della supplementazione acuta di caffeina sulla prestazione cognitiva legata al tempo di reazione negli atleti ed esplorare possibili moderatori.",
+          "risultati": [
+            "La caffeina è risultata associata a un tempo di reazione più breve (SMD = -0.624; IC 95% da -0.944 a -0.304; P < 0.001), con eterogeneità sostanziale (I² totale = 84.9%; intervallo di predizione da -2.093 a 0.844).",
+            "Le stime per accuratezza (SMD = -0.249; IC 95% da -0.602 a 0.104; P = 0.162) e punteggio al compito (SMD = -0.463; IC 95% da -1.161 a 0.235; P = 0.168) sono risultate imprecise.",
+            "Le analisi esplorative dei moderatori non hanno fornito evidenza coerente di un andamento dose-dipendente: è emersa una differenza tra sottogruppi per categoria di dose, ma la meta-regressione con dose continua non è risultata statisticamente significativa.",
+            "La certezza delle prove è stata giudicata molto bassa per tutti gli esiti."
+          ],
+          "limiti": "Dichiarati dagli autori: certezza delle prove molto bassa, eterogeneità sostanziale, stime imprecise per accuratezza e punteggio al compito; analisi dei moderatori esplorative. Gli autori indicano che tempi di reazione più brevi non equivalgono di per sé a un migliore processo decisionale.",
+          "perche_selezionato": "La meta-analisi quantifica l'associazione tra caffeina acuta e tempo di reazione negli atleti, evidenziando al contempo eterogeneità elevata e certezza delle prove molto bassa.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43148692",
+          "titolo_originale": "[Gestational diabetes: Guidelines from the College of French Gynecologists and Obstetricians and from the French Society of Diabetology].",
+          "rivista": "Gynecologie, obstetrique, fertilite & senologie",
+          "rivista_abbr": "Gynecol Obstet Fertil Senol",
+          "data": "2026-12-07",
+          "doi": "10.1016/j.gofs.2026.10.003",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43148692/",
+          "tema": "Salute femminile",
+          "titolo_it": "Diabete gestazionale: linee guida del Collegio dei Ginecologi e Ostetrici Francesi e della Società Francese di Diabetologia",
+          "tipo_studio": "Linea guida di pratica clinica (metodologia GRADE, domande in formato PICO, validazione con processo Delphi)",
+          "popolazione": "Donne in gravidanza con o a rischio di diabete gestazionale e relativi neonati; numero non applicabile/non riportato nell'abstract.",
+          "obiettivo": "Aggiornare la strategia di screening e gestione del diabete gestazionale.",
+          "risultati": [
+            "Definizione e rilevanza: il diabete gestazionale è definito come disturbo transitorio della regolazione glicemica diagnosticato in gravidanza, a prescindere dal trattamento necessario; è considerato precoce se diagnosticato prima di 20 settimane di amenorrea. È associato a maggiore morbilità materna e perinatale e a morbilità a lungo termine in madre e figlio.",
+            "Screening (come formulato dalla linea guida): screening basato su fattori di rischio nel primo trimestre (da 10 settimane) e tra 24 e 28 settimane; fattori di rischio (ne basta uno): età ≥40 anni, BMI ≥30 kg/m², familiarità di primo grado per diabete, precedente diabete gestazionale, precedente neonato macrosomico (≥4000 g) (raccomandazione forte, qualità delle prove bassa). Glicemia a digiuno nel primo trimestre dopo 10 settimane: 0.95-1.25 g/L per diabete gestazionale precoce, ≥1.26 g/L per diabete preesistente non diagnosticato (raccomandazione forte, qualità moderata). A 24-28 settimane, strategia in un solo passaggio con OGTT 75 g (raccomandazione debole, qualità molto bassa), con soglie diagnostiche ≥0.92 g/L a digiuno, ≥1.80 g/L a 1 ora e ≥1.53 g/L a 2 ore (raccomandazione forte, qualità moderata).",
+            "Gestione (come formulato dalla linea guida): obiettivi glicemici a digiuno <0.95 g/L e a 2 ore dall'inizio del pasto <1.20 g/L (raccomandazione debole, qualità bassa); monitoraggio capillare iniziale di quattro misurazioni al giorno. In caso di controllo inadeguato nonostante le modifiche dello stile di vita, la linea guida indica l'insulina rispetto alla metformina (raccomandazione 'low', qualità moderata) e rispetto alle sulfoniluree (raccomandazione forte, qualità alta). I dati sul monitoraggio continuo della glicemia sono giudicati insufficienti per formulare una raccomandazione.",
+            "Parto e neonato (come formulato dalla linea guida): ecografia a circa 36-37 settimane in caso di sospetta macrosomia, diabete non controllato o peso fetale stimato >90° percentile (raccomandazione debole, qualità molto bassa); taglio cesareo se peso fetale sospettato >4500 g (raccomandazione 'low', qualità molto bassa); parto tra 38 e 39 settimane in caso di diabete di difficile controllo o sospetta macrosomia, non programmato di routine se ben controllato con feto di peso normale (raccomandazione 'low', qualità molto bassa); misure di prevenzione dell'ipoglicemia neonatale e monitoraggio clinico per tutti i neonati. L'abstract è troncato: il resto delle raccomandazioni non è riportato."
+          ],
+          "limiti": "Molte raccomandazioni si basano su prove di qualità bassa o molto bassa (come indicato nell'abstract). L'abstract disponibile è troncato; il contenuto successivo (inclusi gestione neonatale e follow-up post-partum) non è riportato nell'abstract.",
+          "perche_selezionato": "Linea guida nazionale francese che aggiorna screening, soglie diagnostiche, obiettivi glicemici e gestione del diabete gestazionale, con il grado di raccomandazione e la qualità delle prove per ciascun punto.",
+          "nota_redazione": ""
+        }
+      ]
+    },
+    {
       "settimana": "2026-12-07",
       "articoli": [
         {
@@ -717,5 +836,5 @@
       ]
     }
   ],
-  "aggiornato": "2026-12-07T18:02+01:00"
+  "aggiornato": "2026-12-14T23:42+01:00"
 }
