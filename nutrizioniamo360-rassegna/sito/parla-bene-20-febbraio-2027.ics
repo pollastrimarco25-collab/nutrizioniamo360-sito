@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NutrizioniaMO 360//Sito//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:parla-bene-2027@nutrizioniamo360
+SEQUENCE:1
+DTSTAMP:20261214T150000Z
+DTSTART:20270220T080000Z
+DTEND:20270220T170000Z
+SUMMARY:Parla bene e ti sarà dato (quasi) tutto – NutrizioniaMO 360
+DESCRIPTION:La comunicazione efficace nella relazione tra professionista sanitario e paziente. Relatore: Costantino Bertucelli. Orario: 9.00-13.00 e 14.00-18.00. Info e iscrizioni: https://nutrizioniamo360.it/#parla-bene
+LOCATION:Sala Ex Oratorio\, Palazzo dei Musei\, Viale Vittorio Veneto 5\, Modena
+URL:https://nutrizioniamo360.it/#parla-bene
+END:VEVENT
+END:VCALENDAR

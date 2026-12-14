@@ -27,12 +27,12 @@ try{ if(sessionStorage.getItem("n360-intro")){ document.documentElement.classNam
 <meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="NutrizioniaMO 360">
 <meta property="og:title" content="NutrizioniaMO 360 · Associazione di promozione sociale, Modena">
-<meta property="og:description" content="Sani stili di vita a 360 gradi: formazione scientifica, divulgazione e lavoro di rete. Prossimi eventi: cena di Natale dei soci, 13 febbraio 2027 e congresso Nutriamo la Vita il 22 maggio 2027.">
+<meta property="og:description" content="Sani stili di vita a 360 gradi: formazione scientifica, divulgazione e lavoro di rete. Prossimi eventi: corso Parla bene e ti sarà dato (quasi) tutto il 20 febbraio 2027 e congresso Nutriamo la Vita il 22 maggio 2027.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NGO", "name": "NutrizioniaMO 3esessanta APS", "alternateName": "NutrizioniaMO 360", "url": "https://nutrizioniamo360.it/", "logo": "https://nutrizioniamo360.it/og-image.png", "description": "Associazione di promozione sociale nata a Modena nel 2022 per promuovere sani stili di vita a 360 gradi, con un approccio scientifico e multidisciplinare.", "foundingDate": "2022-03-08", "taxID": "04020480366", "vatID": "04020480366", "email": "nutrizioniamo360@gmail.com", "telephone": "+39 331 983 8404", "address": {"@type": "PostalAddress", "streetAddress": "Via Alberto Brasili 91", "postalCode": "41122", "addressLocality": "Modena", "addressCountry": "IT"}, "sameAs": ["https://www.instagram.com/nutrizioniamo_360/"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Cena di Natale dei soci di NutrizioniaMO 360", "startDate": "2026-11-25T20:30:00+01:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Elio Park", "address": {"@type": "PostalAddress", "addressLocality": "Modena", "addressCountry": "IT"}}, "organizer": {"@type": "Organization", "name": "NutrizioniaMO 3esessanta APS"}}</script>
-<!-- Dati strutturati dell'evento "Parla bene" da reinserire quando saranno noti luogo e orario (Google richiede "location") -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Parla bene e ti sarà dato (quasi) tutto", "description": "La comunicazione efficace nella relazione tra professionista sanitario e paziente: una giornata di formazione organizzata da NutrizioniaMO 360.", "startDate": "2027-02-20T09:00:00+01:00", "endDate": "2027-02-20T18:00:00+01:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Sala Ex Oratorio, Palazzo dei Musei", "address": {"@type": "PostalAddress", "streetAddress": "Viale Vittorio Veneto 5", "addressLocality": "Modena", "addressCountry": "IT"}}, "performer": {"@type": "Person", "name": "Costantino Bertucelli"}, "url": "https://nutrizioniamo360.it/#parla-bene", "organizer": {"@type": "Organization", "name": "NutrizioniaMO 3esessanta APS", "url": "https://nutrizioniamo360.it/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Congresso Nutriamo la Vita 2027 – VI edizione", "startDate": "2027-05-22", "endDate": "2027-05-22", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "description": "Congresso annuale di NutrizioniaMO 360: un momento di aggiornamento e confronto tra professionisti dell'area sanitaria.", "location": {"@type": "Place", "name": "Modena", "address": {"@type": "PostalAddress", "addressLocality": "Modena", "addressCountry": "IT"}}, "organizer": {"@type": "Organization", "name": "NutrizioniaMO 3esessanta APS"}}</script>
 
 <style>
@@ -613,6 +613,7 @@ footer .tbd{background:rgba(255,255,255,.08);color:#F7D3AE;border-color:#F7D3AE}
 .rs-archivio summary span{font-weight:400;color:var(--tenue)}
 .rs-archivio ul{margin:0 0 18px;padding-left:20px;display:grid;gap:8px;font-size:.97rem}
 .rs-vuoto{padding:28px;border:1.5px dashed var(--linea);border-radius:18px;text-align:center;color:var(--tenue)}
+.quote-tab{border-collapse:collapse;width:100%;font-size:.95rem;margin:4px 0 10px}.quote-tab th,.quote-tab td{padding:8px 6px;border-bottom:1px solid var(--linea);text-align:left}.quote-tab thead th{font-size:.8rem;font-weight:600;color:var(--tenue)}.quote-tab td{font-weight:700;color:var(--marrone);white-space:nowrap}.btn-iscrizione{border-color:var(--pesca);color:var(--marrone)}.btn-iscrizione:hover{border-color:var(--pesca-testo);background:var(--pesca-chiaro)}
 </style>
 </head>
 <body>
@@ -674,7 +675,7 @@ footer .tbd{background:rgba(255,255,255,.08);color:#F7D3AE;border-color:#F7D3AE}
         <p class="lead narrow">NutrizioniaMO 360 nasce nel 2022 per promuovere sani stili di vita a 360 gradi, con un approccio scientifico, multidisciplinare e orientato alla pratica quotidiana. Uniamo divulgazione, formazione scientifica e lavoro di rete per migliorare la qualità della presa in carico nutrizionale e preventiva.</p>
         <div class="chips-evento">
           <a class="chip-evento" href="#prossimi" data-fine="2026-11-25"><span class="pallino" aria-hidden="true"></span><span>Prossimo appuntamento: <strong>25 novembre</strong>, Cena di Natale dei soci</span></a>
-          <a class="chip-evento" href="#parla-bene" data-fine="2027-02-13"><span class="pallino" aria-hidden="true"></span><span>Prossimo appuntamento: <strong>13 febbraio 2027</strong>, Parla bene e ti sarà dato (quasi) tutto</span></a>
+          <a class="chip-evento" href="#parla-bene" data-fine="2027-02-20"><span class="pallino" aria-hidden="true"></span><span>Prossimo appuntamento: <strong>20 febbraio 2027</strong>, Parla bene e ti sarà dato (quasi) tutto</span></a>
           <a class="chip-evento" href="#prossimi" data-fine="2027-05-22"><span class="pallino" aria-hidden="true"></span><span>Prossimo appuntamento: <strong>22 maggio 2027</strong>, Congresso Nutriamo la Vita</span></a>
         </div>
         <div class="btns">
@@ -711,7 +712,7 @@ footer .tbd{background:rgba(255,255,255,.08);color:#F7D3AE;border-color:#F7D3AE}
             <h2>Sei un professionista sanitario?</h2>
             <p>Congressi accreditati ECM, workshop e incontri di aggiornamento basati sulle evidenze, per confrontarti con medici, biologi nutrizionisti, dietisti e altre figure sanitarie.</p>
             <ul class="percorso-link">
-              <li><a href="#parla-bene">13 febbraio 2027: Parla bene e ti sarà dato (quasi) tutto</a></li>
+              <li><a href="#parla-bene">20 febbraio 2027: Parla bene e ti sarà dato (quasi) tutto</a></li>
               <li><a href="#eventi">22 maggio 2027: Congresso Nutriamo la Vita</a></li>
               <li><a href="#archivio" data-filtro="pro">Gli eventi per professionisti già realizzati</a></li>
             </ul>
@@ -756,17 +757,18 @@ footer .tbd{background:rgba(255,255,255,.08);color:#F7D3AE;border-color:#F7D3AE}
           <a class="link-freccia" href="https://docs.google.com/forms/d/1S6ihtOJHgXW6ENFzsthMmSEh6yCQlyiVTR7vR9UBWm4/viewform" target="_blank" rel="noopener">Non sei ancora socio? Associati</a>
         </div>
       </article>
-      <article class="evento-top" data-fine="2027-02-13">
-        <div class="data" role="img" aria-label="13 febbraio 2027"><div><strong>13</strong><span>feb 2027</span></div></div>
+      <article class="evento-top" data-fine="2027-02-20">
+        <div class="data" role="img" aria-label="20 febbraio 2027"><div><strong>20</strong><span>feb 2027</span></div></div>
         <div class="info">
           <span class="tag pro">Biologi nutrizionisti</span>
           <h3>Parla bene e ti sarà dato (quasi) tutto</h3>
           <p class="muted">Per trasformare la propria competenza in adesione al percorso: comunicazione persuasiva, linguaggio di precisione e gestione delle obiezioni.</p>
-          <div class="meta"><span>Sabato 13 febbraio 2027</span><span>Luogo: <span class="tbd">Coming soon</span></span><span>Orario: <span class="tbd">Coming soon</span></span><span>Iscrizioni in apertura a breve</span></div>
+          <div class="meta"><span>Sabato 20 febbraio 2027</span><span>9.00–13.00 e 14.00–18.00</span><span>Sala Ex Oratorio, Palazzo dei Musei, Modena</span></div>
           <div class="cal-azioni">
-            <span class="countdown" data-data="2027-02-13" hidden></span>
-            <a class="btn-mini" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Parla+bene+e+ti+sar%C3%A0+dato+%28quasi%29+tutto+%E2%80%93+NutrizioniaMO+360&amp;dates=20270213%2F20270214&amp;details=Evento+di+NutrizioniaMO+360+per+biologi+nutrizionisti%3A+comunicazione+persuasiva%2C+linguaggio+di+precisione+e+gestione+delle+obiezioni." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Aggiungi a Google Calendar</a>
-            <a class="btn-mini" href="evento-13-febbraio-2027.ics" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>Calendario Apple / Outlook (.ics)</a>
+            <span class="countdown" data-data="2027-02-20" hidden></span>
+            <a class="btn-mini btn-iscrizione" href="https://forms.gle/dxuP97MRk6yrrs11A" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>Iscriviti al corso</a>
+            <a class="btn-mini" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Parla+bene+e+ti+sar%C3%A0+dato+%28quasi%29+tutto+%E2%80%93+NutrizioniaMO+360&amp;dates=20270220T090000%2F20270220T180000&amp;ctz=Europe%2FRome&amp;details=La+comunicazione+efficace+nella+relazione+tra+professionista+sanitario+e+paziente.+Relatore%3A+Costantino+Bertucelli.+Orario%3A+9.00-13.00+e+14.00-18.00.+Info+e+iscrizioni%3A+https%3A%2F%2Fnutrizioniamo360.it%2F%23parla-bene&amp;location=Sala+Ex+Oratorio%2C+Palazzo+dei+Musei%2C+Viale+Vittorio+Veneto+5%2C+Modena" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Aggiungi a Google Calendar</a>
+            <a class="btn-mini" href="parla-bene-20-febbraio-2027.ics" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>Calendario Apple / Outlook (.ics)</a>
           </div>
           <a class="link-freccia" href="#parla-bene">Scopri l’evento</a>
         </div>
@@ -1189,16 +1191,18 @@ footer .tbd{background:rgba(255,255,255,.08);color:#F7D3AE;border-color:#F7D3AE}
           <a class="link-freccia" href="https://docs.google.com/forms/d/1S6ihtOJHgXW6ENFzsthMmSEh6yCQlyiVTR7vR9UBWm4/viewform" target="_blank" rel="noopener">Non sei ancora socio? Associati</a>
         </div>
       </article>
-      <article class="evento-top evento-dett" id="parla-bene" data-fine="2027-02-13">
-        <div class="data" role="img" aria-label="13 febbraio 2027"><div><strong>13</strong><span>feb 2027</span></div></div>
+      <article class="evento-top evento-dett" id="parla-bene" data-fine="2027-02-20">
+        <div class="data" role="img" aria-label="20 febbraio 2027"><div><strong>20</strong><span>feb 2027</span></div></div>
         <div class="info">
           <span class="tag pro">Biologi nutrizionisti</span>
           <h3>Parla bene e ti sarà dato (quasi) tutto</h3>
-          <div class="meta"><span>Sabato 13 febbraio 2027</span><span>Luogo: <span class="tbd">Coming soon</span></span><span>Orario: <span class="tbd">Coming soon</span></span><span>Iscrizioni in apertura a breve</span></div>
+          <p class="muted">La comunicazione efficace nella relazione tra professionista sanitario e paziente</p>
+          <div class="meta"><span>Sabato 20 febbraio 2027</span><span>9.00–13.00 e 14.00–18.00</span><span>Sala Ex Oratorio, Palazzo dei Musei, Modena</span></div>
           <div class="cal-azioni">
-            <span class="countdown" data-data="2027-02-13" hidden></span>
-            <a class="btn-mini" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Parla+bene+e+ti+sar%C3%A0+dato+%28quasi%29+tutto+%E2%80%93+NutrizioniaMO+360&amp;dates=20270213%2F20270214&amp;details=Evento+di+NutrizioniaMO+360+per+biologi+nutrizionisti%3A+comunicazione+persuasiva%2C+linguaggio+di+precisione+e+gestione+delle+obiezioni." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Aggiungi a Google Calendar</a>
-            <a class="btn-mini" href="evento-13-febbraio-2027.ics" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>Calendario Apple / Outlook (.ics)</a>
+            <span class="countdown" data-data="2027-02-20" hidden></span>
+            <a class="btn-mini btn-iscrizione" href="https://forms.gle/dxuP97MRk6yrrs11A" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>Iscriviti al corso</a>
+            <a class="btn-mini" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Parla+bene+e+ti+sar%C3%A0+dato+%28quasi%29+tutto+%E2%80%93+NutrizioniaMO+360&amp;dates=20270220T090000%2F20270220T180000&amp;ctz=Europe%2FRome&amp;details=La+comunicazione+efficace+nella+relazione+tra+professionista+sanitario+e+paziente.+Relatore%3A+Costantino+Bertucelli.+Orario%3A+9.00-13.00+e+14.00-18.00.+Info+e+iscrizioni%3A+https%3A%2F%2Fnutrizioniamo360.it%2F%23parla-bene&amp;location=Sala+Ex+Oratorio%2C+Palazzo+dei+Musei%2C+Viale+Vittorio+Veneto+5%2C+Modena" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Aggiungi a Google Calendar</a>
+            <a class="btn-mini" href="parla-bene-20-febbraio-2027.ics" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>Calendario Apple / Outlook (.ics)</a>
           </div>
         </div>
         <div class="dett-corpo">
@@ -1225,11 +1229,31 @@ footer .tbd{background:rgba(255,255,255,.08);color:#F7D3AE;border-color:#F7D3AE}
                 <p class="muted">Conoscenze e strumenti che determinano la qualità dei tuoi risultati.</p>
               </div>
             </div>
+            <div class="dett-colonne">
+              <div>
+                <h4>Sede e orari</h4>
+                <p>Sala Ex Oratorio, Palazzo dei Musei<br>Viale Vittorio Veneto 5, Modena<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Palazzo+dei+Musei%2C+Viale+Vittorio+Veneto+5%2C+Modena" target="_blank" rel="noopener">Apri in Google Maps</a></p>
+                <p>Sabato 20 febbraio 2027<br>9.00–13.00 e 14.00–18.00</p>
+              </div>
+              <div>
+                <h4>Quote di iscrizione</h4>
+                <table class="quote-tab">
+                  <thead><tr><th scope="col">Quota</th><th scope="col">Fino al 31/12/2026</th><th scope="col">Dal 01/01/2027</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">Soci</th><td>75&nbsp;€</td><td>90&nbsp;€</td></tr>
+                    <tr><th scope="row">Non soci</th><td>110&nbsp;€</td><td>120&nbsp;€</td></tr>
+                  </tbody>
+                </table>
+                <p class="muted">Non sei ancora socio? <a href="#associarsi">Scopri come associarti</a>.</p>
+              </div>
+            </div>
+            <div class="btns"><a class="btn pesca" href="https://forms.gle/dxuP97MRk6yrrs11A" target="_blank" rel="noopener">Iscriviti al corso</a></div>
           </div>
           <aside class="relatore">
             <span class="rel-foto" role="img" aria-label="Foto di Costantino Bertucelli, relatore"></span>
             <span class="ruolo">Relatore</span>
             <strong>Costantino Bertucelli</strong>
+            <span class="muted">Business Coach</span>
           </aside>
         </div>
       </article>
