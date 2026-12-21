@@ -1,6 +1,126 @@
 {
   "numeri": [
     {
+      "settimana": "2026-12-21",
+      "articoli": [
+        {
+          "pmid": "43205650",
+          "titolo_originale": "Oligosaccharide supplementation for infants and toddlers: systematic review and meta-analysis of growth, dietary intake, sleep, and bowel outcomes from randomised controlled trials.",
+          "rivista": "Advances in nutrition (Bethesda, Md.)",
+          "rivista_abbr": "Adv Nutr",
+          "data": "2026-12-17",
+          "doi": "10.1016/j.advnut.2026.100796",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43205650/",
+          "tema": "Nutrizione clinica",
+          "titolo_it": "Supplementazione con oligosaccaridi in lattanti e bambini piccoli: revisione sistematica e meta-analisi di trial randomizzati controllati su crescita, apporto alimentare, sonno e funzione intestinale.",
+          "tipo_studio": "Revisione sistematica e meta-analisi di RCT (53 pubblicazioni; numero di RCT non riportato nell'abstract); modelli a effetti casuali, certezza delle prove valutata con GRADE",
+          "popolazione": "9 533 lattanti o bambini piccoli (0-36 mesi) in trial con interventi di durata di almeno due settimane.",
+          "obiettivo": "Valutare gli effetti della supplementazione con oligosaccaridi su crescita, apporto alimentare, sonno e funzione intestinale in lattanti e bambini piccoli (0-36 mesi).",
+          "risultati": [
+            "Crescita: risultati misti sui dieci outcome meta-analizzabili. Certezza alta di assenza di effetto sullo z-score della lunghezza (differenza media, MD, 0.009; IC 95% da -0.016 a 0.034).",
+            "Certezza moderata di assenza di effetto su z-score del peso, circonferenza cranica (cm/die e z-score) e z-score del BMI. Il guadagno di peso in g al giorno è risultato maggiore (entità non riportata nell'abstract).",
+            "Apporto alimentare (mL/die): certezza moderata di assenza di effetto. Sonno: dati insufficienti per la sintesi quantitativa; quanto riportato indicava assenza di effetto.",
+            "Funzione intestinale (quattro outcome meta-analizzabili): certezza alta di riduzione del pH fecale (MD -0.587; da -0.748 a -0.426) e di assenza di effetto sulla diarrea."
+          ],
+          "limiti": "Dati insufficienti sugli outcome del sonno per la meta-analisi. Gli autori indicano come non chiaro se, o come, la variazione del pH fecale si traduca in effetti sulla salute a lungo termine. Estrazione dei dati da parte di un solo revisore, verificata da un secondo. Altri limiti non riportati nell'abstract.",
+          "perche_selezionato": "Sintetizza le prove RCT su crescita, apporto alimentare, sonno e funzione intestinale per un'integrazione diffusa negli alimenti per lattanti e bambini piccoli.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43150061",
+          "titolo_originale": "Association of adverse pregnancy outcomes history and lifestyle factors with cardio-renal-metabolic multimorbidity: a prospective cohort study.",
+          "rivista": "BMC medicine",
+          "rivista_abbr": "BMC Med",
+          "data": "2026-09-14",
+          "doi": "10.1186/s12916-026-05224-w",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43150061/",
+          "tema": "Salute femminile",
+          "titolo_it": "Associazione tra storia di esiti avversi della gravidanza e fattori di stile di vita con la multimorbilità cardio-renale-metabolica: studio di coorte prospettico.",
+          "tipo_studio": "Coorte prospettica (UK Biobank), con modelli multistato",
+          "popolazione": "165 684 donne della UK Biobank. Multimorbilità cardio-renale-metabolica (CRMM) definita come presenza concomitante di almeno due tra malattia cardiovascolare, diabete di tipo 2 e malattia renale cronica.",
+          "obiettivo": "Valutare l'interazione tra storia di esiti avversi della gravidanza (APO) e fattori di stile di vita (dieta, fumo, alcol, attività fisica, forma corporea) sull'insorgenza e sulla progressione delle malattie cardio-renali-metaboliche (CRMD).",
+          "risultati": [
+            "Mediana di follow-up di 44 anni dallo stato iniziale (primo parto vivo o diagnosi di APO). La storia di APO è associata a percentuali di progressione più alte nella maggior parte delle transizioni.",
+            "Stato iniziale-prima CRMD: 19.84% vs 15.56%; aHR 3.32 (IC 95% 3.07-3.58). Prima CRMD-CRMM: 24.27% vs 19.86%; aHR 1.41 (1.20-1.66). CRMM-morte: 26.95% vs 19.04%; aHR 1.65 (1.20-2.25).",
+            "Stato iniziale-morte: 1.41% vs 3.04%; aHR 1.46 (1.10-1.94). Prima CRMD-morte: 5.81% vs 8.37%; aHR 1.28 (0.93-1.76).",
+            "È riportata un'interazione significativa tra APO e fattori di stile di vita ad alto rischio (in particolare alcol, attività fisica insufficiente, forma corporea non salutare) nella transizione da APO alla prima CRMD. Il modello predittivo multistato indica che la combinazione di stato APO e numero di fattori di rischio di stile di vita è associata a una maggiore probabilità di progressione."
+          ],
+          "limiti": "Non riportati nell'abstract. Disegno osservazionale: le associazioni non implicano causalità. Per le transizioni stato iniziale-morte e prima CRMD-morte le percentuali elencate per primo sono inferiori a quelle del confronto, pur con aHR >1; l'abstract non spiega questa differenza. L'IC dell'aHR per prima CRMD-morte include 1.",
+          "perche_selezionato": "Esamina l'associazione tra APO e stile di vita con la progressione verso multimorbilità e mortalità in una grande coorte femminile.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43197313",
+          "titolo_originale": "Which Ergogenic Supplements Improve Exercise Performance in Hypoxia? A Systematic Review and Network Meta-analysis.",
+          "rivista": "Sports medicine - open",
+          "rivista_abbr": "Sports Med Open",
+          "data": "2026-12-16",
+          "doi": "10.1186/s40798-026-01184-w",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43197313/",
+          "tema": "Nutrizione sportiva",
+          "titolo_it": "Quali integratori ergogenici migliorano la prestazione fisica in ipossia? Revisione sistematica e network meta-analisi.",
+          "tipo_studio": "Revisione sistematica e network meta-analisi bayesiana di RCT (44 studi)",
+          "popolazione": "599 partecipanti in 44 studi su integrazione nutrizionale e prestazione durante esposizione acuta a quota o ipossia.",
+          "obiettivo": "Valutare e classificare gli effetti degli integratori nutrizionali sulla prestazione fisica durante esposizione ipossica acuta.",
+          "risultati": [
+            "Tempo all'esaurimento (TTE): la caffeina come singolo integratore ha mostrato il maggiore miglioramento (SMD 0.81; CrI 95% 0.51-1.10) e la probabilità di ranking più alta (SUCRA 0.85).",
+            "Nitrato, TTE: tendenza positiva nell'analisi primaria (SMD 0.28; CrI 95% da -0.02 a 0.57). Nell'analisi di sensibilità senza i protocolli di TTE intermittente: SMD 0.36 (CrI 95% 0.02-0.70).",
+            "Tempo di completamento: i carboidrati hanno mostrato la stima più favorevole (SMD -0.36; CrI 95% da -0.88 a 0.13; SUCRA 0.81), con CrI che include lo zero.",
+            "La maggior parte degli altri interventi non ha mostrato effetti ergogenici rilevanti; per diversi interventi le prove sono limitate e con notevole incertezza."
+          ],
+          "limiti": "Gli autori indicano certezza delle prove bassa per la maggior parte degli interventi e risultati per il nitrato non del tutto coerenti tra le analisi. Il campione complessivo è di 599 partecipanti, con notevole incertezza per diversi interventi. Altri limiti non riportati nell'abstract.",
+          "perche_selezionato": "Confronta e classifica più strategie di integrazione sulla prestazione in ipossia acuta, distinguendo TTE e tempo di completamento.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43155889",
+          "titolo_originale": "Changes in sweet beverage consumption, beverage substitutions and mortality: a prospective cohort study from the Norwegian Women and Health Study.",
+          "rivista": "The British journal of nutrition",
+          "rivista_abbr": "Br J Nutr",
+          "data": "2026-12-09",
+          "doi": "10.1017/S000711452610974X",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43155889/",
+          "tema": "Longevità",
+          "titolo_it": "Variazioni nel consumo di bevande zuccherate, sostituzioni tra bevande e mortalità: studio di coorte prospettico del Norwegian Women and Health Study.",
+          "tipo_studio": "Coorte prospettica (NOWAC), regressione di Cox",
+          "popolazione": "26 522 partecipanti del Norwegian Women and Health Study (NOWAC), con dati raccolti tramite FFQ in due momenti. Mediana di follow-up 15.2 anni, 1 309 decessi (846 per tumore).",
+          "obiettivo": "Valutare come le variazioni nel consumo di bevande zuccherate (SSB), bevande con edulcoranti artificiali (ASB) e succo 100%, e la sostituzione di una bevanda dolce con un'altra, siano associate a mortalità per tutte le cause e per tumore.",
+          "risultati": [
+            "Le variazioni nel consumo di SSB o ASB non sono risultate associate a mortalità per tutte le cause o per tumore.",
+            "Ogni aumento di 210 mL/die di succo è associato in modo suggestivo a mortalità per tutte le cause più alta (HR 1.16; IC 95% 1.06-1.27).",
+            "Per la mortalità per tumore: HR 1.13 (IC 95% 1.00-1.26); l'associazione non è più significativa dopo correzione per test multipli.",
+            "La sostituzione di una bevanda dolce con un'altra non è risultata associata a mortalità per tutte le cause o per tumore."
+          ],
+          "limiti": "Gli autori indicano che servono ulteriori ricerche sulle variazioni longitudinali delle bevande dolci per confermare i risultati in altre popolazioni. Disegno osservazionale; consumo rilevato con FFQ in due momenti. Altri limiti non riportati nell'abstract.",
+          "perche_selezionato": "Valuta le variazioni nel tempo del consumo di bevande dolci, incluso il succo 100%, in relazione alla mortalità.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43200016",
+          "titolo_originale": "Effects of higher-protein dietary interventions on lipid profile in adults with type 2 diabetes mellitus: a systematic review and meta-analysis of randomized controlled trials.",
+          "rivista": "Nutrition journal",
+          "rivista_abbr": "Nutr J",
+          "data": "2026-09-22",
+          "doi": "10.1186/s12937-026-01390-y",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43200016/",
+          "tema": "Prevenzione e infiammazione",
+          "titolo_it": "Effetti degli interventi dietetici a più alto contenuto proteico sul profilo lipidico in adulti con diabete mellito di tipo 2: revisione sistematica e meta-analisi di trial randomizzati controllati.",
+          "tipo_studio": "Revisione sistematica e meta-analisi di 20 RCT; differenze medie ponderate (WMD) con modelli a effetti fissi o casuali",
+          "popolazione": "1 480 adulti con diabete mellito di tipo 2 in 20 RCT che confrontavano diete a più alto contenuto proteico (≥20% dell'energia totale da proteine) con diete di controllo.",
+          "obiettivo": "Valutare gli effetti degli interventi dietetici a più alto contenuto proteico sui parametri lipidici in adulti con diabete di tipo 2.",
+          "risultati": [
+            "Trigliceridi: WMD -0.17 mmol/L (IC 95% da -0.29 a -0.06; P = 0.002). Colesterolo totale: WMD -0.13 mmol/L (da -0.22 a -0.04; P = 0.003).",
+            "Colesterolo HDL: WMD 0.03 mmol/L (da 0.01 a 0.05; P = 0.003).",
+            "Colesterolo LDL: nessun effetto significativo (WMD -0.007 mmol/L; da -0.081 a 0.067; P = 0.847).",
+            "Le analisi di sensibilità hanno confermato la robustezza dei risultati. La meta-regressione ha identificato l'età come modificatore della risposta di trigliceridi e colesterolo totale. Non è emersa evidenza di bias di pubblicazione."
+          ],
+          "limiti": "Gli autori indicano la necessità di conferma in trial randomizzati a lungo termine. L'abstract riporta una ricerca \"through August 2026\". Durata degli interventi, composizione delle diete di controllo ed eterogeneità (I²) non riportate nell'abstract.",
+          "perche_selezionato": "Quantifica gli effetti di diete a più alto contenuto proteico sui lipidi plasmatici in adulti con diabete di tipo 2, popolazione ad alto rischio cardiovascolare.",
+          "nota_redazione": ""
+        }
+      ]
+    },
+    {
       "settimana": "2026-12-14",
       "articoli": [
         {
@@ -836,5 +956,5 @@
       ]
     }
   ],
-  "aggiornato": "2026-12-14T23:42+01:00"
+  "aggiornato": "2026-12-21T14:00+01:00"
 }
