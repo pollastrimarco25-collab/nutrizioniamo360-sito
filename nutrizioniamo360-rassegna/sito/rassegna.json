@@ -1,6 +1,126 @@
 {
   "numeri": [
     {
+      "settimana": "2026-12-28",
+      "articoli": [
+        {
+          "pmid": "43241751",
+          "titolo_originale": "High dose protein supplementation is associated with increased mortality in critically ill patients: A meta-analysis of randomized trials.",
+          "rivista": "Journal of critical care",
+          "rivista_abbr": "J Crit Care",
+          "data": "2026-12-25",
+          "doi": "10.1016/j.jcrc.2026.155871",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43241751/",
+          "tema": "Nutrizione clinica",
+          "titolo_it": "La supplementazione proteica ad alte dosi è associata a un aumento della mortalità nei pazienti critici: una meta-analisi di studi randomizzati",
+          "tipo_studio": "Meta-analisi di 4 RCT",
+          "popolazione": "6 133 pazienti adulti critici (3 040 nel gruppo con supplementazione proteica ad alte dosi vs 3 093 nel gruppo di controllo) provenienti da 4 RCT, ciascuno con almeno 500 pazienti randomizzati.",
+          "obiettivo": "Aggiornare la meta-analisi sugli RCT di supplementazione proteica ad alte dosi rispetto alle cure usuali nei pazienti critici adulti, con la mortalità al follow-up più lungo disponibile come esito primario.",
+          "risultati": [
+            "Mortalità al follow-up più lungo disponibile: 895/3 040 (29,4%) nel gruppo con proteine ad alte dosi vs 851/3 093 (27,5%) nel gruppo di controllo; RR 1,07; IC 95% 1,04-1,10; I² = 0%; p = 0,007.",
+            "Analisi di sensibilità che esclude l'unico RCT monocentrico: 859/2 796 (30,7%) vs 817/2 837 (28,8%); RR 1,07; IC 95% 1,02-1,12; I² = 0%; p = 0,03.",
+            "Secondo gli autori, entità e direzione dell'effetto sono state confermate anche aggiungendo gli RCT con più di 200 pazienti (dati numerici non riportati nell'abstract).",
+            "Esiti secondari estratti (mortalità a diversi tempi, durata della ventilazione meccanica, degenza in terapia intensiva e ospedaliera, insufficienza renale acuta, terapia sostitutiva renale): risultati non riportati nell'abstract."
+          ],
+          "limiti": "Numero ridotto di studi (4 RCT); inclusi solo trial con almeno 500 pazienti nell'analisi principale; un solo RCT monocentrico. Definizione delle dosi proteiche nei singoli studi e rischio di bias non riportati nell'abstract.",
+          "perche_selezionato": "Meta-analisi aggiornata con i più recenti RCT di grandi dimensioni, che riporta un'associazione tra apporto proteico elevato e mortalità nei pazienti critici, con eterogeneità I² = 0%.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43227819",
+          "titolo_originale": "Intensive nutritional therapy reverses frailty in decompensated cirrhosis: A randomized controlled trial.",
+          "rivista": "Clinical nutrition (Edinburgh, Scotland)",
+          "rivista_abbr": "Clin Nutr",
+          "data": "2026-12-10",
+          "doi": "10.1016/j.clnu.2026.106879",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43227819/",
+          "tema": "Longevità",
+          "titolo_it": "La terapia nutrizionale intensiva inverte la fragilità nella cirrosi scompensata: uno studio randomizzato controllato",
+          "tipo_studio": "RCT monocentrico in aperto (registrato nel Clinical Trial Registry of India, CTRI/2023/04/051453)",
+          "popolazione": "100 adulti con cirrosi scompensata, randomizzati 1:1 a terapia nutrizionale intensiva o cure standard per 6 mesi.",
+          "obiettivo": "Valutare se un intervento nutrizionale strutturato migliora la fragilità e gli esiti clinici nei pazienti con cirrosi scompensata.",
+          "risultati": [
+            "Variazione del Liver Frailty Index (LFI) a 6 mesi: miglioramento maggiore nel gruppo di intervento rispetto ai controlli (differenza media -0,51 punti; IC 95% da -0,63 a -0,39; p < 0,001). Reversione a stato non fragile o pre-fragile: 92,3% vs 13,3% (p < 0,001).",
+            "Circonferenza media del braccio +2,3 vs -2,9 cm (p < 0,001); albumina sierica +0,68 vs -0,52 g/dL (p < 0,001); punteggio SIP (qualità di vita) +5,6 vs +1,7 punti (p < 0,001).",
+            "Tassi di ospedalizzazione: 24% vs 42% (p = 0,048).",
+            "Analisi multivariata: l'assegnazione all'intervento ha predetto in modo indipendente il miglioramento della fragilità (OR aggiustato 5,16; IC 95% 1,13-26,92; p = 0,03) dopo correzione per le variazioni dei parametri nutrizionali e di qualità di vita."
+          ],
+          "limiti": "Disegno monocentrico e in aperto, campione di 100 pazienti, durata di 6 mesi (dal disegno dello studio). L'intervallo di confidenza dell'OR aggiustato è ampio (1,13-26,92). Numerosità dei sottogruppi per la reversione della fragilità e ulteriori limiti non riportati nell'abstract.",
+          "perche_selezionato": "RCT che valuta con una misura oggettiva (LFI) l'effetto di un intervento nutrizionale strutturato su fragilità, parametri nutrizionali, qualità di vita e ospedalizzazioni nella cirrosi scompensata.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43221860",
+          "titolo_originale": "Mediterranean diets shift gastrointestinal tryptophan metabolism toward the serotonin pathway with responses linked to gut microbiome composition; insights from the DIRECT-PLUS trial.",
+          "rivista": "Gut microbes",
+          "rivista_abbr": "Gut Microbes",
+          "data": "2026-12-21",
+          "doi": "10.1080/19490976.2026.2779946",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43221860/",
+          "tema": "Microbiota",
+          "titolo_it": "Le diete mediterranee spostano il metabolismo gastrointestinale del triptofano verso la via della serotonina, con risposte legate alla composizione del microbioma intestinale; evidenze dallo studio DIRECT-PLUS",
+          "tipo_studio": "Analisi di metaboliti fecali e microbioma nell'ambito di un RCT di 18 mesi (DIRECT-PLUS)",
+          "popolazione": "294 partecipanti con obesità addominale/dislipidemia, randomizzati a linee guida alimentari salutari, dieta mediterranea (MED) o dieta green-mediterranea (Green-MED). Numerosità per gruppo non riportata nell'abstract.",
+          "obiettivo": "Valutare l'influenza a lungo termine degli interventi dietetici sugli aminoacidi aromatici (AAA) fecali e sui metaboliti derivati, e le interazioni con il microbioma intestinale e con gli esiti cardiometabolici.",
+          "risultati": [
+            "Al basale, la composizione microbica complessiva era associata a 32 metaboliti (correlazioni di Spearman cross-validate > 0,3). I tre AAA erano correlati con grasso intraepatico, PCR e trigliceridi (q < 0,05).",
+            "Nel metabolismo del triptofano, la chinurenina era associata a un profilo metabolico meno favorevole, mentre il catabolismo verso la via della serotonina era associato a un profilo più favorevole.",
+            "Entrambi gli interventi mediterranei hanno spostato il metabolismo del triptofano verso la via della serotonina; analisi di mediazione esplorative hanno supportato un potenziale ruolo mediatore nel miglioramento del BMI.",
+            "L'arricchimento in specie di Oscillospiraceae/Lachnospiraceae (es. SGB4964, SGB15229) era associato a spostamenti più ampi verso la via della serotonina, che restavano significativi fino a 18 mesi."
+          ],
+          "limiti": "Le analisi di mediazione sono dichiarate esplorative; le associazioni con il microbioma e con gli esiti cardiometabolici non permettono inferenze causali; gli autori indicano la necessità di validazione meccanicistica. Dimensioni dell'effetto per gruppo e limiti ulteriori non riportati nell'abstract.",
+          "perche_selezionato": "Collega, in un RCT di 18 mesi, interventi mediterranei, metabolismo fecale del triptofano, composizione del microbioma e parametri cardiometabolici.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43205459",
+          "titolo_originale": "Multiple micronutrient supplementation for women during pregnancy in low- and middle-income countries.",
+          "rivista": "The Cochrane database of systematic reviews",
+          "rivista_abbr": "Cochrane Database Syst Rev",
+          "data": "2026-12-18",
+          "doi": "10.1002/14651858.CD004905.pub7",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43205459/",
+          "tema": "Salute femminile",
+          "titolo_it": "Supplementazione con multimicronutrienti nelle donne in gravidanza nei paesi a basso e medio reddito",
+          "tipo_studio": "Revisione sistematica Cochrane con meta-analisi (aggiornamento) di 26 RCT, individuali e cluster; sintesi con modelli a effetti casuali e valutazione GRADE",
+          "popolazione": "26 trial (186 305 donne in gravidanza nei paesi a basso e medio reddito), di cui 24 (170 330 donne) inclusi nelle meta-analisi; 12 trial cluster-randomizzati e 14 randomizzati individualmente. Tutti i 26 trial confrontavano MMS con ferro con o senza acido folico.",
+          "obiettivo": "Valutare benefici e danni della supplementazione orale con multimicronutrienti (MMS) in gravidanza, rispetto a ferro e acido folico e/o placebo, su esiti materni, fetali e infantili.",
+          "risultati": [
+            "MMS con ferro e acido folico vs ferro (con o senza acido folico): SGA RR 0,92 (IC 95% 0,87-0,97; 18 trial, 58 870 partecipanti; certezza moderata); basso peso alla nascita RR 0,88 (IC 95% 0,85-0,91; 20 trial, 70 888 partecipanti; certezza moderata); nati piccoli vulnerabili RR 0,91 (IC 95% 0,83-0,99; 1 trial, 1 520 partecipanti; certezza moderata).",
+            "Parto pretermine RR 0,95 (IC 95% 0,89-1,00; 20 trial, 94 139 partecipanti; certezza bassa); natimortalità RR 0,93 (IC 95% 0,85-1,02; 19 trial, 101 078 partecipanti; certezza moderata); mortalità neonatale RR 0,99 (IC 95% 0,89-1,09; 15 trial, 83 588 partecipanti; certezza bassa); mortalità infantile RR 1,20 (IC 95% 0,77-1,87; 3 trial, 16 338 partecipanti; certezza bassa).",
+            "Esiti materni: anemia RR 1,01 (IC 95% 0,96-1,07; 12 trial, 31 749 partecipanti; certezza moderata); aborto spontaneo RR 0,96 (IC 95% 0,89-1,04; 15 trial, 117 617 partecipanti; certezza bassa); emoglobina nel terzo trimestre MD 0,52 g/L (IC 95% da -0,46 a 1,49 g/L; 7 trial, 6 544 partecipanti; certezza bassa); taglio cesareo RR 1,14 (IC 95% 1,00-1,31; 6 trial, 14 296 partecipanti; certezza moderata).",
+            "Incertezza (certezza molto bassa): aumento ponderale gestazionale eccessivo RR 1,09 (IC 95% 0,78-1,54; 2 trial, 8 453 partecipanti); diarrea RR 0,75 (IC 95% 0,35-1,61; 3 trial, 3 688 partecipanti); vomito RR 0,96 (IC 95% 0,68-1,37; 5 trial, 6 861 partecipanti). Confronto MMS vs placebo: nessun trial."
+          ],
+          "limiti": "Per diversi esiti la certezza delle prove è bassa o molto bassa; alcuni esiti derivano da pochi trial (es. nati piccoli vulnerabili: 1 trial); nessun trial ha confrontato MMS con placebo; tutti i confronti riguardano ferro con o senza acido folico. L'abstract è troncato (le conclusioni degli autori sono incomplete) e i risultati della valutazione del rischio di bias (RoB 1) non sono riportati nell'abstract.",
+          "perche_selezionato": "Aggiornamento Cochrane di ampia dimensione (oltre 170 000 donne nelle meta-analisi) con stime di effetto e livelli di certezza GRADE per esiti neonatali e materni della supplementazione con MMS in gravidanza.",
+          "nota_redazione": ""
+        },
+        {
+          "pmid": "43215971",
+          "titolo_originale": "Effects of different dietary supplements on athletic performance in basketball players: a systematic review and Bayesian network meta-analysis.",
+          "rivista": "Journal of the International Society of Sports Nutrition",
+          "rivista_abbr": "J Int Soc Sports Nutr",
+          "data": "2026-12-19",
+          "doi": "10.1080/15502783.2026.2779920",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/43215971/",
+          "tema": "Nutrizione sportiva",
+          "titolo_it": "Effetti di diversi integratori alimentari sulla performance atletica nei giocatori di basket: revisione sistematica e meta-analisi in rete bayesiana",
+          "tipo_studio": "Revisione sistematica con meta-analisi in rete bayesiana (53 report inclusi; sintesi primaria su 52 coorti da 51 report)",
+          "popolazione": "1 103 partecipanti (giocatori di basket) nella sintesi primaria; analisi per livello competitivo esplorative.",
+          "obiettivo": "Confrontare gli effetti degli integratori alimentari sulla performance nel basket, con analisi per livello competitivo come obiettivo secondario.",
+          "risultati": [
+            "Caffeina vs placebo (intervalli di credibilità al 95%): salto verticale SMD 0,23 (da 0,06 a 0,39); sprint -0,48 (da -0,66 a -0,29); cambio di direzione -0,34 (da -0,58 a -0,09). Gli intervalli per la potenza di picco con caffeina e con bicarbonato di sodio escludevano lo zero solo di poco.",
+            "La co-ingestione caffeina-carboidrati era favorevole per resistenza, salto verticale e sprint; la stima per il tiro era inconclusiva.",
+            "Rispetto al placebo, stime favorevoli anche per colostro bovino e arginina più vitamina C (resistenza), integratori multi-ingrediente (potenza di picco), carboidrati-proteine (sprint) e bicarbonato di sodio (sprint, sprint ripetuti e shuttle).",
+            "Nessun intervallo trattamento-placebo escludeva lo zero per sforzo percepito, palleggio, tiro o marcatori di danno muscolare; il confronto indipendente ferro più vitamina C vs vitamina C sulla resistenza era inconclusivo."
+          ],
+          "limiti": "Gli autori indicano che le analisi per livello competitivo erano esplorative, che l'evidenza per gli interventi meno studiati è preliminare e che l'applicabilità alla performance in partita richiede ulteriori indagini. Rischio di bias valutato con RoB 2 (risultati non riportati nell'abstract); i ranking vanno interpretati insieme alle stime di effetto e alle analisi di sensibilità.",
+          "perche_selezionato": "Network meta-analysis che confronta più integratori su dieci domini di outcome nel basket, con stime specifiche per outcome e per integratore.",
+          "nota_redazione": ""
+        }
+      ]
+    },
+    {
       "settimana": "2026-12-21",
       "articoli": [
         {
@@ -956,5 +1076,5 @@
       ]
     }
   ],
-  "aggiornato": "2026-12-21T14:00+01:00"
+  "aggiornato": "2026-12-28T15:20+01:00"
 }
